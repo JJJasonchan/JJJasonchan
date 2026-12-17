@@ -8,7 +8,7 @@ Computer Science student at Jinan University, building AI applications and nativ
 
 ## 代表项目 / Featured
 
-- **荔枝识别 / Litchi recognition** — 双 YOLOv8 模型的病虫害检测，Vue 前端，Flask/Gunicorn 后端经 Nginx 部署在 Ubuntu。Pest and disease detection with dual YOLOv8 models, a Vue frontend, and a Flask/Gunicorn backend behind Nginx on Ubuntu.
+- **[荔枝识别 / Litchi recognition](https://github.com/JJJasonchan/lychee-disease-detection)** — 双 YOLOv8 模型的病虫害检测，Vue 前端，Flask/Gunicorn 后端经 Nginx 部署在 Ubuntu。Pest and disease detection with dual YOLOv8 models, a Vue frontend, and a Flask/Gunicorn backend behind Nginx on Ubuntu.
 - [**Daily**](https://github.com/JJJasonchan/Daily) — Swift + SwiftUI 做的原生离线 macOS 待办与提醒应用，已在 GitHub 发布。A native, offline macOS task and reminder app built with Swift and SwiftUI, released on GitHub.
 - [**新闻系统 / News System**](https://github.com/JJJasonchan/news-system-coursework) — FastAPI 后端 + Next.js 前端的新闻阅读系统，MySQL 存储，可选 Redis 缓存。A news reading system with a FastAPI backend and Next.js frontend, backed by MySQL and optional Redis caching.
 
