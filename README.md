@@ -1,6 +1,6 @@
 # Jason Chan
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&width=520&lines=LLM%20Engineering%20%C2%B7%20RAG%20%C2%B7%20Agents;Computer%20Vision%20%C2%B7%20YOLOv8;Native%20macOS%20Apps%20%C2%B7%20SwiftUI;Building%20in%20public)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&width=520&lines=Hi%2C%20I%27m%20JJJason;LLM%20Engineering%20%C2%B7%20RAG%20%C2%B7%20Agents;Computer%20Vision%20%C2%B7%20YOLOv8;Native%20macOS%20Apps%20%C2%B7%20SwiftUI)](https://git.io/typing-svg)
 
 做 AI 应用和原生工具。专注 LLM 工程化——RAG、Agent 与评测——同时做计算机视觉和后端开发。
 
